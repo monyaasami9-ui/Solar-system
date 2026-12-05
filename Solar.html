@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نشاط 1 - رتب الكواكب</title>
+
+<style>
+body{
+    font-family: Tahoma, Arial, sans-serif;
+    background:#041d4a;
+    color:white;
+    text-align:center;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    padding-top:60px;
+}
+
+h1{
+    color:#ffd56a;
+    margin-bottom:30px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+.btn{
+    background:#1f7ea1;
+    color:white;
+    border:2px solid #6fe8ff;
+    border-radius:10px;
+    padding:15px;
+    margin:10px;
+    width:320px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#2596be;
+}
+
+#message{
+    margin-top:30px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.nav{
+    margin-top:50px;
+}
+
+.nav button{
+    background:#1f7ea1;
+    color:white;
+    border:1px solid #6fe8ff;
+    border-radius:8px;
+    padding:10px 20px;
+    margin:5px;
+    cursor:pointer;
+}
+
+footer{
+    margin-top:40px;
+    color:#7fdfff;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>نشاط ١: رتب الكواكب</h1>
+
+    <p>
+        ابدأ من الشمس ورتب الكواكب التالية في ذهنك:
+        <br>
+        الأرض | عطارد | المريخ | الزهرة
+        <br><br>
+        اختر الإجابة الصحيحة:
+    </p>
+
+    <button class="btn" onclick="correctAnswer()">
+        عطارد ← الزهرة ← الأرض ← المريخ
+    </button>
+
+    <button class="btn" onclick="wrongAnswer()">
+        الزهرة ← عطارد ← الأرض ← المريخ
+    </button>
+
+    <div id="message"></div>
+
+    <div class="nav">
+        <button onclick="alert('العودة للصفحة الرئيسية')">
+            الرئيسية
+        </button>
+
+        <button onclick="alert('الانتقال للنشاط السابق')">
+            السابق
+        </button>
+
+        <button onclick="alert('الانتقال للنشاط التالي')">
+            التالي
+        </button>
+    </div>
+
+    <footer>
+        ED633 | علوم | المجموعة الشمسية
+    </footer>
+
+</div>
+
+<script>
+function correctAnswer(){
+    document.getElementById("message").innerHTML =
+    "✅ أحسنت! الإجابة الصحيحة: عطارد ← الزهرة ← الأرض ← المريخ <br> لقد أتقنت ترتيب الكواكب الداخلية!";
+    document.getElementById("message").style.color = "#7CFC00";
+}
+
+function wrongAnswer(){
+    document.getElementById("message").innerHTML =
+    "❌ حاول مرة أخرى. تذكر أن عطارد هو الأقرب إلى الشمس ثم الزهرة.";
+    document.getElementById("message").style.color = "#ff8080";
+}
+</script>
+
+</body>
+</html>
